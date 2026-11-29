@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>MoveFast Hawaii — Last-Minute Moving Help</title>
+  <title>MoveFast Hawaii — Launching Soon</title>
+  <meta name="description" content="MoveFast Hawaii: delivery, junk removal, and pack &amp; prep across the islands. Launching soon. Join the waitlist." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
@@ -504,6 +505,7 @@
     /* ─── MOBILE ─── */
     @media (max-width: 640px) {
       nav { padding: 16px 20px; }
+      .nav-contact { display: none; }
       .section { padding: 72px 20px; }
       .payment-block { padding: 32px 24px; }
       .payment-flow { flex-direction: column; align-items: flex-start; }
@@ -517,106 +519,43 @@
 
   <!-- NAV -->
   <nav>
-    <a class="nav-logo" href="#">MOVEFAST<span> HAWAII</span></a>
+    <a class="nav-logo" href="#top">MOVEFAST<span> HAWAII</span></a>
     <a class="nav-contact" href="mailto:bookings.movefasthawaii@gmail.com">bookings.movefasthawaii@gmail.com</a>
   </nav>
 
   <!-- HERO -->
   <section class="hero" id="top">
-    <p class="hero-eyebrow">Available across Hawaii · Same-day dispatch</p>
-    <h1 class="hero-title">LAST-MINUTE<br /><span class="accent">MOVING</span><br />HELP</h1>
-    <p class="hero-sub">Book a mover fast. No full-service pricing. No waiting weeks. Submit your request and we'll handle the rest.</p>
+    <p class="hero-eyebrow">Launching soon · Hawaii</p>
+    <h1 class="hero-title">TRUCK WORK,<br /><span class="accent">DONE</span><br />FAST</h1>
+    <p class="hero-sub">MoveFast Hawaii is getting ready to launch delivery, junk removal, and pack &amp; prep across the islands. We're not taking bookings yet. Join the list and you'll hear first when we open.</p>
     <div class="hero-cta">
-      <a href="#forms" class="btn-primary" onclick="selectPath('customer')">Book Moving Help</a>
-      <a href="#forms" class="btn-outline" onclick="selectPath('mover')">Become a Mover</a>
+      <a href="#forms" class="btn-primary" onclick="selectPath('customer')">Join the Waitlist</a>
+      <a href="#forms" class="btn-outline" onclick="selectPath('mover')">Join the Crew</a>
     </div>
   </section>
 
-  <!-- HOW IT WORKS -->
-  <section class="section" id="how">
-    <p class="section-label">Process</p>
-    <h2 class="section-title">HOW IT WORKS</h2>
+  <!-- SERVICES -->
+  <section class="section" id="services">
+    <p class="section-label">What's coming</p>
+    <h2 class="section-title">THREE SERVICES. ONE TRUCK.</h2>
     <div class="steps">
       <div class="step">
         <div class="step-num">01</div>
-        <div class="step-title">Submit Request</div>
-        <div class="step-desc">Fill out the booking form with your move details. Takes 2 minutes.</div>
+        <div class="step-title">Delivery</div>
+        <div class="step-desc">Marketplace pickups, single items, and small moves. Facebook find across town? We'll bring it home.</div>
       </div>
       <div class="step">
         <div class="step-num">02</div>
-        <div class="step-title">Receive Quote</div>
-        <div class="step-desc">We review your job and send a confirmed price by text or email.</div>
+        <div class="step-title">Junk Removal</div>
+        <div class="step-desc">Old furniture, appliances, and garage clutter, hauled out and gone.</div>
       </div>
       <div class="step">
         <div class="step-num">03</div>
-        <div class="step-title">Pay Securely</div>
-        <div class="step-desc">Pay via secure Stripe payment link before your mover is assigned.</div>
-      </div>
-      <div class="step">
-        <div class="step-num">04</div>
-        <div class="step-title">Move Done</div>
-        <div class="step-desc">Your assigned mover completes the job. Simple, done, handled.</div>
+        <div class="step-title">Pack &amp; Prep</div>
+        <div class="step-desc">Boxing, wrapping, and staging so moving day goes quick.</div>
       </div>
     </div>
-  </section>
-
-  <div class="divider"></div>
-
-  <!-- PRICING -->
-  <section class="section" id="pricing">
-    <p class="section-label">Pricing</p>
-    <h2 class="section-title">STARTING RATES</h2>
-    <div class="pricing-grid">
-      <div class="price-card">
-        <div class="price-type">Studio / Single Room</div>
-        <div class="price-range">$80–$150</div>
-        <div class="price-note">Custom quote for stairs, heavy items</div>
-      </div>
-      <div class="price-card">
-        <div class="price-type">1-Bedroom Move</div>
-        <div class="price-range">$150–$300</div>
-        <div class="price-note">Quoted based on complexity</div>
-      </div>
-      <div class="price-card">
-        <div class="price-type">2-Bedroom Move</div>
-        <div class="price-range">$300–$500</div>
-        <div class="price-note">Custom pricing for distance + size</div>
-      </div>
-      <div class="price-card">
-        <div class="price-type">Marketplace Pickup</div>
-        <div class="price-range">From $80</div>
-        <div class="price-note">Facebook, Craigslist, and more</div>
-      </div>
-      <div class="price-card">
-        <div class="price-type">Junk / Small Haul</div>
-        <div class="price-range">$75–$200</div>
-        <div class="price-note">Coming soon</div>
-      </div>
-    </div>
-    <p class="pricing-disclaimer">All pricing is subject to custom quote. Minimum charge: $80. Stairs, heavy items, urgency, distance, and multiple stops affect final price. A Stripe payment link will be sent before dispatch.</p>
-  </section>
-
-  <div class="divider"></div>
-
-  <!-- PAYMENT -->
-  <section class="section" id="payment">
-    <p class="section-label">Payment</p>
-    <h2 class="section-title">HOW PAYMENT WORKS</h2>
-    <div class="payment-block">
-      <p class="payment-note">MoveFast uses secure online payment. After you submit your request, we review the job details and send a Stripe payment link before dispatch. Your mover is assigned once payment is confirmed.</p>
-      <div class="payment-flow">
-        <div class="payment-step">Submit Request</div>
-        <div class="payment-arrow">→</div>
-        <div class="payment-step">Receive Quote</div>
-        <div class="payment-arrow">→</div>
-        <div class="payment-step">Pay via Stripe</div>
-        <div class="payment-arrow">→</div>
-        <div class="payment-step">Mover Assigned</div>
-        <div class="payment-arrow">→</div>
-        <div class="payment-step">Job Complete</div>
-      </div>
-      <div class="tax-note">Final quoted price may include applicable taxes and fees. · Hawaii GET License: Pending issuance · Operated by Brownefield Holdings, LLC</div>
-    </div>
+    <p class="pricing-disclaimer">Not taking bookings or payments yet. Pricing will be shared at launch.</p>
   </section>
 
   <div class="divider"></div>
@@ -629,143 +568,84 @@
       <!-- PATH SELECTOR -->
       <div class="path-selector" role="tablist">
         <button class="path-btn active" id="tab-customer" role="tab" aria-selected="true" onclick="selectPath('customer')">
-          <span class="path-icon">📦</span>
-          Book Moving Help
+          <span class="path-icon">📋</span>
+          Join the Waitlist
         </button>
         <button class="path-btn" id="tab-mover" role="tab" aria-selected="false" onclick="selectPath('mover')">
           <span class="path-icon">🚛</span>
-          Become a Mover
+          Join the Crew
         </button>
       </div>
 
-      <!-- CUSTOMER FORM -->
+      <!-- WAITLIST FORM -->
       <div class="form-panel active" id="panel-customer">
-        <h3 class="form-title">BOOK YOUR MOVE</h3>
-        <p class="form-subtitle">Fill in your details and we'll confirm a quote before charging anything.</p>
+        <h3 class="form-title">JOIN THE WAITLIST</h3>
+        <p class="form-subtitle">No booking, no payment. Just tell us what you'd use us for and we'll reach out when we launch.</p>
 
         <div id="customer-success" class="success-msg">
           <div class="check">✅</div>
-          <h3>Request Received</h3>
-          <p>We'll review your details and send a quote via text or email. Payment is collected via Stripe before dispatch.</p>
+          <h3>You're on the List</h3>
+          <p>Mahalo! We'll let you know as soon as MoveFast Hawaii opens in your area.</p>
         </div>
 
         <form id="customer-form" action="https://formspree.io/f/xykvklea" method="POST">
-          <input type="hidden" name="_form_type" value="customer-booking" />
+          <input type="hidden" name="_form_type" value="waitlist" />
+          <input type="hidden" name="_subject" value="MoveFast waitlist signup" />
           <div class="form-grid">
             <div class="field">
               <label>First Name <span class="req">*</span></label>
               <input type="text" name="first_name" required placeholder="e.g. Kaimana" />
             </div>
             <div class="field">
-              <label>Last Name <span class="req">*</span></label>
-              <input type="text" name="last_name" required placeholder="e.g. Kahale" />
-            </div>
-            <div class="field">
-              <label>Phone <span class="req">*</span></label>
-              <input type="tel" name="phone" required placeholder="(808) 000-0000" />
-            </div>
-            <div class="field">
               <label>Email <span class="req">*</span></label>
               <input type="email" name="email" required placeholder="you@email.com" />
             </div>
             <div class="field">
-              <label>Move Type <span class="req">*</span></label>
-              <select name="move_type" required>
-                <option value="" disabled selected>Select type</option>
-                <option>Studio / Single Room Move</option>
-                <option>1-Bedroom Move</option>
-                <option>2-Bedroom Move</option>
-                <option>Marketplace / Facebook Pickup</option>
-                <option>Single Item Delivery</option>
-                <option>Junk Haul / Small Haul</option>
-                <option>Other / Custom</option>
-              </select>
+              <label>Phone (optional)</label>
+              <input type="tel" name="phone" placeholder="(808) 000-0000" />
             </div>
             <div class="field">
-              <label>Desired Date &amp; Time <span class="req">*</span></label>
-              <input type="text" name="desired_datetime" required placeholder="e.g. May 25, afternoon" />
-            </div>
-            <div class="field full">
-              <label>Pickup Address <span class="req">*</span></label>
-              <input type="text" name="pickup_address" required placeholder="Street, City, Island" />
-            </div>
-            <div class="field full">
-              <label>Delivery Address <span class="req">*</span></label>
-              <input type="text" name="delivery_address" required placeholder="Street, City, Island" />
-            </div>
-            <div class="field">
-              <label>Stairs / Elevator?</label>
-              <select name="stairs">
-                <option value="" disabled selected>Select</option>
-                <option>No stairs</option>
-                <option>Stairs at pickup</option>
-                <option>Stairs at delivery</option>
-                <option>Stairs at both</option>
-                <option>Elevator available</option>
-              </select>
-            </div>
-            <div class="field">
-              <label>Truck Needed?</label>
-              <select name="truck_needed">
-                <option value="" disabled selected>Select</option>
-                <option>Yes — large truck needed</option>
-                <option>Small truck / van OK</option>
-                <option>No truck needed</option>
-                <option>Not sure</option>
-              </select>
-            </div>
-            <div class="field">
-              <label>Urgency</label>
-              <select name="urgency">
-                <option value="" disabled selected>Select</option>
-                <option>Same-day ASAP</option>
-                <option>Today (flexible time)</option>
-                <option>Tomorrow</option>
-                <option>Within a few days</option>
-                <option>Planning ahead</option>
-              </select>
-            </div>
-            <div class="field">
-              <label>Approx. Number of Items</label>
-              <select name="item_count">
-                <option value="" disabled selected>Select</option>
-                <option>1–3 items</option>
-                <option>4–10 items</option>
-                <option>11–20 items</option>
-                <option>Full room / apartment</option>
+              <label>Island <span class="req">*</span></label>
+              <select name="island" required>
+                <option value="" disabled selected>Select island</option>
+                <option>Oahu</option>
+                <option>Maui</option>
+                <option>Big Island</option>
+                <option>Kauai</option>
+                <option>Molokai</option>
+                <option>Lanai</option>
               </select>
             </div>
             <div class="field full">
-              <label>Heavy or Oversized Items?</label>
-              <input type="text" name="heavy_items" placeholder="e.g. sofa, washer/dryer, safe, piano" />
+              <label>Most Interested In</label>
+              <select name="service_interest">
+                <option value="" disabled selected>Select</option>
+                <option>Delivery / marketplace pickup</option>
+                <option>Junk removal</option>
+                <option>Pack &amp; prep</option>
+                <option>All of it</option>
+              </select>
             </div>
             <div class="field full">
-              <label>Additional Notes</label>
-              <textarea name="notes" placeholder="Anything else we should know about this job…"></textarea>
+              <label>What Would You Use Us For?</label>
+              <textarea name="notes" placeholder="e.g. Couch from Facebook Marketplace, Kapolei to Kaneohe"></textarea>
             </div>
           </div>
 
-          <div class="checkbox-field" style="margin-top:20px;">
-            <input type="checkbox" name="authorization" id="auth-check" required />
-            <label for="auth-check">
-              <strong>I authorize MoveFast Hawaii</strong> and its assigned mover to retrieve, transport, and deliver the item(s) described in this request. This authorization is limited to logistics and transportation only. For marketplace pickups: I confirm that I have permission to release or receive the item(s) listed and that the pickup/delivery details provided are accurate. <strong>I understand that payment is required before dispatch.</strong>
-            </label>
-          </div>
-
-          <button type="submit" class="submit-btn">Submit Booking Request</button>
-          <p class="form-disclaimer">By submitting this form, you agree to receive a price quote before any payment is collected. Payment is processed via Stripe. Final quoted price may include applicable taxes and fees. Operated by Brownefield Holdings, LLC.</p>
+          <button type="submit" class="submit-btn">Join the Waitlist</button>
+          <p class="form-disclaimer">We'll only use your info to tell you when we launch. No booking is created and nothing is charged. Operated by Brownefield Holdings, LLC.</p>
         </form>
       </div>
 
       <!-- MOVER FORM -->
       <div class="form-panel" id="panel-mover">
-        <h3 class="form-title">JOIN AS A MOVER</h3>
-        <p class="form-subtitle">2–3 jobs/week. Flexible schedule. Get paid fast. No heavy commitments to start.</p>
+        <h3 class="form-title">JOIN THE CREW</h3>
+        <p class="form-subtitle">We're building our crew before launch. Independent, per-job work: pick the jobs you want, no shifts, no minimums.</p>
 
         <div id="mover-success" class="success-msg">
           <div class="check">✅</div>
           <h3>Application Received</h3>
-          <p>We'll review your details and reach out when jobs are available in your area.</p>
+          <p>Mahalo! We'll reach out before launch when jobs open up in your area.</p>
         </div>
 
         <form id="mover-form" action="https://formspree.io/f/xykvklea" method="POST">
@@ -861,6 +741,12 @@
     </div>
   </section>
 
+  <!-- SISTER BRAND -->
+  <section class="section" style="padding-top:64px;padding-bottom:64px;text-align:center;">
+    <p class="section-label">Sister brand</p>
+    <p class="payment-note" style="margin:0 auto;">Need something fixed <em>inside</em> the home, like cable cleanup or small repairs? That's <strong style="color:var(--white);">Quick Fix Hawaiʻi</strong>, coming soon. If it needs the truck, it's MoveFast.</p>
+  </section>
+
   <!-- FOOTER -->
   <footer>
     <div class="footer-logo">MOVEFAST<span> HAWAII</span></div>
@@ -898,6 +784,7 @@
       form.addEventListener('submit', async function(e) {
         e.preventDefault();
         const btn = form.querySelector('.submit-btn');
+        const label = btn.textContent;
         btn.disabled = true;
         btn.textContent = 'Sending…';
 
@@ -915,12 +802,12 @@
             success.scrollIntoView({ behavior: 'smooth', block: 'center' });
           } else {
             btn.disabled = false;
-            btn.textContent = 'Submit';
+            btn.textContent = label;
             alert('Something went wrong. Please email us directly at bookings.movefasthawaii@gmail.com');
           }
         } catch(err) {
           btn.disabled = false;
-          btn.textContent = 'Submit';
+          btn.textContent = label;
           alert('Network error. Please email bookings.movefasthawaii@gmail.com directly.');
         }
       });
